@@ -6,6 +6,19 @@ The benchmark is constructed from a knowledge graph derived from the Microsoft A
 
 The benchmark contains **94 question templates** organized into four classes and **2,182 instantiated questions**. Its templates vary in semantic target, attribute granularity, disjunctive intent, graph structure, and analytical operation.
 
+## Evaluation focus and advanced question aspects
+
+HyGraQA is designed to assess whether large language models—and especially GraphRAG systems—can correctly interpret and answer questions that require both **semantic understanding** and **structural reasoning** over a knowledge graph. It includes semantic-only and structure-only questions as well as hybrid questions that combine semantic and structural constraints.
+
+The benchmark varies the questions along several complementary dimensions:
+
+- **One or multiple semantic targets:** A question may require semantic matching against one entity type or combine multiple targets. For example, a system may need to find papers relevant to an intent and also consider whether their venues are relevant to that same intent.
+- **Semantic granularity:** The intent may apply to an entity as a whole (for example, “papers that discuss deep learning”) or to a particular attribute of that entity (for example, “papers whose titles discuss deep learning”). The latter requires distinguishing an attribute-level match from an entity-level match.
+- **Joint or disjunctive intent:** A joint intent requires satisfying multiple semantic aspects together (for example, “papers discussing deep learning and machine learning”). A disjunctive intent allows alternatives (for example, “venues focusing on IoT or cloud computing”). Correctly interpreting the conjunction or alternative is part of the task.
+- **Structural constraints:** Questions may additionally constrain publication years, authorship, citations, keywords, venues, or graph-based aggregates and negation.
+
+The reference answers are expert-produced and distinguish among **semantic-only, structure-only, and hybrid** questions; **joint and disjunctive** semantic intents; and **entity-level and attribute-level** semantic granularity. These distinctions make it possible to evaluate whether a GraphRAG system recognizes the kind of reasoning a question requires, applies the semantic intent to the correct entity or attribute, and combines semantic and structural constraints appropriately.
+
 ## Benchmark contents
 
 | File | Description |
