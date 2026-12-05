@@ -7,23 +7,16 @@ import secrets
 import time
 from copy import deepcopy
 
-#from markdown_it.common.html_re import attribute
 from neo4j import GraphDatabase, basic_auth
 from scipy.sparse import safely_cast_index_arrays
-#from scipy.stats import kendalltau
 from sentence_transformers import SentenceTransformer
 from sympy.codegen.ast import integer
 
-#from torch.ao.nn.quantized.functional import threshold
-#from torch.fx.experimental.unification import variable
-
-
-#from sklearn.metrics.pairwise import cosine_similarity
 LIMIT_K = 20
 
-NEO4J_URI = "neo4j://127.0.0.1:7687"
-NEO4J_USER = "neo4j"
-NEO4J_PASS = "Mahou_3138"
+NEO4J_URI = "{neo4j_url_here}"
+NEO4J_USER = "{neo4j_username_here}"
+NEO4J_PASS = "{neo4j_user_password_here}"
 
 driver = GraphDatabase.driver(
     NEO4J_URI,
