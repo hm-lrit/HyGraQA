@@ -1,0 +1,2118 @@
+{
+    "QC1": {
+        "T1": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year > {paperYear} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent}"
+            }
+        },
+        "T2": {
+            "question": "Which papers published after {paperYear} discuss *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year > {paperYear} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent_or}"
+            }
+        },
+        "T3": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year >= {paperYear1} and p.paper_year <= {paperYear2} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent}"
+            }
+        },
+        "T4": {
+            "question": "Which papers published between {paperYear1} and {paperYear2}  discuss *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year >= {paperYear1} and p.paper_year <= {paperYear2} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent_or}"
+            }
+        },
+        "T5": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year > {paperYear} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}"
+            }
+        },
+        "T6": {
+            "question": "Which papers published after {paperYear} discuss *{intent_or}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year > {paperYear} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent_or}"
+            }
+        },
+        "T7": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year >= {paperYear1} and p.paper_year <= {paperYear2} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}"
+            }
+        },
+        "T8": {
+            "question": "Which papers published between {paperYear1} and {paperYear2}  discuss *{intent_or}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year >= {paperYear1} and p.paper_year <= {paperYear2} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent_or}"
+            }
+        },
+        "T9": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year > {paperYear} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T10": {
+            "question": "Which papers published after {paperYear} discuss *{intent_or}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year > {paperYear} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent_or}"
+            }
+        },
+        "T11": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year >= {paperYear1} and p.paper_year <= {paperYear2} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T12": {
+            "question": "Which papers published between {paperYear1} and {paperYear2}  discuss *{intent_or}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper) WHERE p.paper_year >= {paperYear1} and p.paper_year <= {paperYear2} RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent_or}"
+            }
+        },
+        "T13": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* on their titles or abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p1"
+                        ]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p2"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper) WHERE p1.paper_year > {paperYear} RETURN p1.paper_id as paper_id UNION MATCH (p2:Paper) WHERE p2.paper_year > {paperYear} RETURN p2.paper_id as paper_id"
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}",
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T14": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}* on their titles or abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p1"
+                        ]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year >= {paperYear1} AND paper_year <= {paperYear2}",
+                        "variable mapping": [
+                            "p2"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper) WHERE p1.paper_year >= {paperYear1} and p1.paper_year <= {paperYear2} RETURN p1.paper_id as paper_id UNION MATCH (p2:Paper) WHERE p2.paper_year >= {paperYear1} and p2.paper_year <= {paperYear2} RETURN p2.paper_id as paper_id"
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}",
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T15": {
+            "question": "Which venues focus on *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Venue",
+                        "vector fields": [
+                            "venue_text_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "v"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (v:Venue) RETURN v.venue_id"
+            },
+            "attribute_intent": {
+                "venue_text_vector": "{intent}"
+            }
+        },
+        "T16": {
+            "question": "Which venues focus on *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Venue",
+                        "vector fields": [
+                            "venue_text_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "v"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (v:Venue) RETURN v.venue_id"
+            },
+            "attribute_intent": {
+                "venue_text_vector": "{intent_or}"
+            }
+        }
+    },
+    "QC2": {
+        "T17": {
+            "question": "Which authors published the most papers as first author in *{paperYear}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[r:WRITTEN_BY]->(a:Author) WHERE p.paper_year = {paperYear} AND r.position = 1 WITH a, COUNT(DISTINCT p) AS paper_count RETURN a.author_id AS author_id, paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+         "T18": {
+            "question": "Which papers published in *{paperYear}* have the most authors ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[:WRITTEN_BY]->(a:Author) WHERE p.paper_year = {paperYear} WITH p, COUNT(DISTINCT a) AS authorCount RETURN p.paper_id AS paper_id, authorCount ORDER BY authorCount DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+         "T19": {
+            "question": "Which paper published in *{paperYear}* has the most authors ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[:WRITTEN_BY]->(a:Author) WHERE p.paper_year = {paperYear} WITH p, COUNT(DISTINCT a) AS authorCount RETURN p.paper_id AS paper_id, authorCount ORDER BY authorCount DESC LIMIT 1"
+            },
+            "attribute_intent": {}
+        },
+         "T20": {
+            "question": "Which keywords were most frequently used in *{paperYear}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year = {paperYear} WITH k, COUNT(DISTINCT p) AS paperCount RETURN k.keyword_id AS keyword_id, paperCount ORDER BY paperCount DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+         "T21": {
+            "question": "Which venues published the most papers in *{paperYear}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_year = {paperYear} WITH v, COUNT(DISTINCT p) AS paperCount RETURN v.venue_id AS venue_id, paperCount ORDER BY paperCount DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T22": {
+            "question": "Which venues have no papers published in *{paperYear}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (v:Venue) WHERE NOT EXISTS {{MATCH (p:Paper)-[:PUBLISHED_AT]->(v) WHERE p.paper_year = {paperYear} }} RETURN v.venue_id AS venue_id LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T23": {
+            "question": "Which authors published the most cited papers in *{paperYear}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[r:WRITTEN_BY]->(a:Author), (p2:Paper)-[:CITES]->(p1) WHERE p1.paper_year = {paperYear} WITH a, COUNT(DISTINCT p2) AS paper_count RETURN a.author_id AS author_id, paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T24": {
+            "question": "Which are the collaborators of *{authorName}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (a1:Author)<-[:WRITTEN_BY]-(p:Paper)-[:WRITTEN_BY]->(a2:Author) WHERE a1.author_id <> a2.author_id AND a1.author_name='{authorName}' RETURN Collect(a2.author_id) as Collaborator_IDs"
+            },
+            "attribute_intent": {}
+        },
+        "T25": {
+            "question": "Which are the most recent collaborators of *{authorName}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (a1:Author)<-[:WRITTEN_BY]-(p:Paper)-[:WRITTEN_BY]->(a2:Author) WHERE a1.author_id <> a2.author_id AND a1.author_name='{authorName}' RETURN a2.author_id as collaborator_id ORDER BY p.paper_year DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T26": {
+            "question": "Which authors have published the most papers with *{authorName}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (a1:Author)<-[:WRITTEN_BY]-(p:Paper)-[:WRITTEN_BY]->(a2:Author) WHERE a1.author_id <> a2.author_id AND a1.author_name='{authorName}' RETURN a2.author_id as collaborator_id, count(p) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T27": {
+            "question": "What are the most cited papers published by *{authorName}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[r:WRITTEN_BY]->(a:Author), (p2:Paper)-[:CITES]->(p1) WHERE a.author_name = '{authorName}' RETURN p1.paper_id as paper_id, COUNT(DISTINCT p2) AS citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T28": {
+            "question": "How many self-citations have been done by *{authorName}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[:WRITTEN_BY]->(a:Author)<-[:WRITTEN_BY]-(p2:Paper), (p1)-[r:CITES]->(p2) WHERE a.author_name = '{authorName}' and p1.paper_id <> p2.paper_id RETURN count(r) as self_citation_count"
+            },
+            "attribute_intent": {}
+        },
+        "T29": {
+            "question": "Which authors have the less self-citations ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[:WRITTEN_BY]->(a:Author)<-[:WRITTEN_BY]-(p2:Paper), (p1)-[r:CITES]->(p2) WHERE p1.paper_id <> p2.paper_id RETURN a.author_id, count(r) as self_citation_count ORDER BY self_citation_count ASC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T30": {
+            "question": "Which authors have the most self-citations ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[:WRITTEN_BY]->(a:Author)<-[:WRITTEN_BY]-(p2:Paper), (p1)-[r:CITES]->(p2) WHERE p1.paper_id <> p2.paper_id RETURN a.author_id, count(r) as self_citation_count ORDER BY self_citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T31": {
+            "question": "Which authors have the most self-citations in *{paperYear}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[:WRITTEN_BY]->(a:Author)<-[:WRITTEN_BY]-(p2:Paper), (p1)-[r:CITES]->(p2) WHERE p1.paper_year = {paperYear} and p1.paper_id <> p2.paper_id RETURN a.author_id, count(r) as self_citation_count ORDER BY self_citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T32": {
+            "question": "In which years the author *{authorName}* got the maximum of citations ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[:WRITTEN_BY]->(a:Author), (p2:Paper)-[r:CITES]->(p1) WHERE a.author_name={authorName} and p1.paper_id <> p2.paper_id RETURN p2.paper_year as paper_year, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T33": {
+            "question": "In which year the author *{authorName}* got the maximum of citations ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[:WRITTEN_BY]->(a:Author), (p2:Paper)-[r:CITES]->(p1) WHERE a.author_name={authorName} and p1.paper_id <> p2.paper_id RETURN p2.paper_year as paper_year, count(r) as citation_count ORDER BY citation_count DESC LIMIT 1"
+            },
+            "attribute_intent": {}
+        },
+        "T34": {
+            "question": "Which papers are the most cited in {paperYear} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[r:CITES]->(p2) WHERE p1.paper_year={paperYear} and p1.paper_id <> p2.paper_id RETURN p2.paper_id as paper_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T35": {
+            "question": "Which venues have received the most citations in {paperYear} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[r:CITES]->(p2)-[:PUBLISHED_AT]->(v:Venue) WHERE p1.paper_year={paperYear} and p1.paper_id <> p2.paper_id RETURN v.venue_id as venue_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T36": {
+            "question": "Which venues have received the most citations ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[r:CITES]->(p2)-[:PUBLISHED_AT]->(v:Venue) WHERE p1.paper_id <> p2.paper_id RETURN v.venue_id as venue_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T37": {
+            "question": "Which venues have received the most citations per year ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p1:Paper)-[r:CITES]->(p2)-[:PUBLISHED_AT]->(v:Venue) WHERE p1.paper_id <> p2.paper_id RETURN v.venue_id as venue_id, p1.paper_year as paper_year, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T38": {
+            "question": "In which years author *{authorName}* has published the most papers as first-author ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[r:WRITTEN_BY]->(a:Author) WHERE a.author_name={authorName} and r.position = 1 RETURN p.paper_year as paper_year, count(r) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T39": {
+            "question": "Which authors have published the most papers as first-authors ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[r:WRITTEN_BY]->(a:Author) WHERE r.position = 1 RETURN a.author_id as author_id, count(r) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T40": {
+            "question": "Count the papers authored by *{authorName}* grouped by authorship position.",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p:Paper)-[r:WRITTEN_BY]->(a:Author) WHERE a.author_name = {authorName} RETURN r.position as authorship_position, count(p) as paper_count"
+            },
+            "attribute_intent": {}
+        },
+        "T41": {
+            "question": "Which keywords are most frequently used by *{authorName}* ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (k:Keyword)<-[rk:HAS_KEYWORD]-(p:Paper)-[r:WRITTEN_BY]->(a:Author) WHERE a.author_name = {authorName} RETURN k.keyword_id as keyword_id, count(rk) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T42": {
+            "question": "Which authors have published the highest number of papers in the same venue, regardless of publication year?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (v:Venue)<-[pv:PUBLISHED_AT]-(p:Paper)-[:WRITTEN_BY]->(a:Author) RETURN a.author_id as author_id, v.venue_id as venue_id, count(pv) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T43": {
+            "question": "Which authors have published the highest number of papers in the same venue per year?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (v:Venue)<-[pv:PUBLISHED_AT]-(p:Paper)-[:WRITTEN_BY]->(a:Author) RETURN a.author_id as author_id, v.venue_id as venue_id, p.paper_year as paper_year, count(pv) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T44": {
+            "question": "Which keywords are most frequently used by *{authorName}* after {paperYear} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (k:Keyword)<-[rk:HAS_KEYWORD]-(p:Paper)-[r:WRITTEN_BY]->(a:Author) WHERE a.author_name = {authorName} and p.paper_year > {paperYear} RETURN k.keyword_id as keyword_id, count(rk) as paper_count ORDER BY paper_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T45": {
+            "question": "What are the most highly cited papers published between {paperYear1} and {paperYear2} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p2:Paper)-[r:CITES]->(p1:Paper) WHERE p1.paper_year >= {paperYear1} and p1.paper_year <= {paperYear2} RETURN p1.paper_id as paper_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T46": {
+            "question": "Which papers received the most citations between {paperYear1} and {paperYear2} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p2:Paper)-[r:CITES]->(p1:Paper) WHERE p2.paper_year >= {paperYear1} and p2.paper_year <= {paperYear2} RETURN p1.paper_id as paper_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T47": {
+            "question": "Which venues received the most citations between {paperYear1} and {paperYear2} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p2:Paper)-[r:CITES]->(p1:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p2.paper_year >= {paperYear1} and p2.paper_year <= {paperYear2} RETURN v.venue_id as venue_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        },
+        "T48": {
+            "question": "Which venues published highly cited papers between {paperYear1} and {paperYear2} ?",
+            "question_components": {
+                "entities": [],
+                "Query": "MATCH (p2:Paper)-[r:CITES]->(p1:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p1.paper_year >= {paperYear1} and p1.paper_year <= {paperYear2} RETURN v.venue_id as venue_id, count(r) as citation_count ORDER BY citation_count DESC LIMIT {limit_k}"
+            },
+            "attribute_intent": {}
+        }
+    },
+    "QC3": {
+        "T49": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent}"
+            }
+        },
+        "T50": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent_or}"
+            }
+        },
+        "T51": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "k"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year > {paperYear} RETURN k.keyword_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent}"
+            }
+        },
+        "T52": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "k"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year > {paperYear} RETURN k.keyword_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent_or}"
+            }
+        },
+        "T53": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} and r.position = 1 RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent}"
+            }
+        },
+        "T54": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} and r.position = 1 RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent_or}"
+            }
+        },
+        "T55": {
+                "question": "Which papers published after {paperYear} discuss *{intent}* and have only one author ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} WITH p, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent}"
+            }
+        },
+        "T56": {
+                "question": "Which papers published after {paperYear} discuss *{intent_or}* and have only one author ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} WITH p, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_vector": "{intent_or}"
+            }
+        },
+        "T57": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}"
+            }
+        },
+        "T58": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent_or}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent_or}"
+            }
+        },
+        "T59": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "k"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year > {paperYear} RETURN k.keyword_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}"
+            }
+        },
+        "T60": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent_or}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "k"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year > {paperYear} RETURN k.keyword_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent_or}"
+            }
+        },
+        "T61": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} and r.position = 1 RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}"
+            }
+        },
+        "T62": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent_or}* on their titles ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} and r.position = 1 RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent_or}"
+            }
+        },
+        "T63": {
+                "question": "Which papers published after {paperYear} discuss *{intent}* on their titles and have only one author ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} WITH p, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent}"
+            }
+        },
+        "T64": {
+                "question": "Which papers published after {paperYear} discuss *{intent_or}* on their titles and have only one author ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_title_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} WITH p, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_title_vector": "{intent_or}"
+            }
+        },
+        "T65": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T66": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent_or}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent_or}"
+            }
+        },
+        "T67": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "k"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year > {paperYear} RETURN k.keyword_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T68": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent_or}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "k"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_year > {paperYear} RETURN k.keyword_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent_or}"
+            }
+        },
+        "T69": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} and r.position = 1 RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T70": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent_or}* on their abstracts ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} and r.position = 1 RETURN a.author_id, p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent_or}"
+            }
+        },
+        "T71": {
+                "question": "Which papers published after {paperYear} discuss *{intent}* on their abstracts and have only one author ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} WITH p, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent}"
+            }
+        },
+        "T72": {
+                "question": "Which papers published after {paperYear} discuss *{intent_or}* on their abstracts and have only one author ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": [
+                            "paper_abstract_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [
+                            "paper_year"
+                        ],
+                        "filtering text": "paper_year > {paperYear}",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper) WHERE p.paper_year > {paperYear} WITH p, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id "
+            },
+            "attribute_intent": {
+                "paper_abstract_vector": "{intent_or}"
+            }
+        },
+        "T73": {
+                "question": "Which papers with only one author were published on venues focusing on *{intent}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Venue",
+                        "vector fields": [
+                            "venue_text_vector"
+                        ],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "v"
+                        ]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper)-[:PUBLISHED_AT]->(v:Venue) WITH p, v, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {
+                "venue_text_vector": "{intent}"
+            }
+        },
+        "T74": {
+                "question": "Which papers with only one author were published on venues focusing on *{intent_or}* ?",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Venue",
+                        "vector fields": [
+                            "venue_text_vector"
+                        ],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "v"
+                        ]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "p"
+                        ]
+                    },
+                    {
+                        "entity": "Author",
+                        "vector fields": [],
+                        "semantic text": "",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": [
+                            "a"
+                        ]
+                    }
+                ],
+                "Query": "MATCH (a:Author)<-[r:WRITTEN_BY]-(p:Paper)-[:PUBLISHED_AT]->(v:Venue) WITH p, v, count(r) as authorCount WHERE authorCount = 1 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {
+                "venue_text_vector": "{intent_or}"
+            }
+        }
+    },
+    "QC4": {
+        "T75": {
+            "question": "Retrieve papers that talk about *{intent}* by their titles and have keywords talking about *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN p.paper_id, k.keyword_id "
+            },
+            "attribute_intent": {"paper_title_vector": "{intent}", "keyword_text_vector": "{intent}"}
+        },
+        "T76": {
+            "question": "Retrieve papers that talk about *{intent}* by their titles and cite papers talking about *{intent}* by their titles too.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p1"]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p2"]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper)-[:CITES]->(p2:Paper) WHERE p1.paper_field='computer science' and p2.paper_field='computer science' and p1.paper_abstract <> '' and p2.paper_abstract <> '' RETURN p1.paper_id as paper_id1, p2.paper_id as paper_id2 "
+            },
+            "attribute_intent": {"paper_title_vector": "{intent}"}
+        },
+        "T77": {
+            "question": "Retrieve papers that talk about *{intent}* by their abstracts and have keywords talking about *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN p.paper_id, k.keyword_id "
+            },
+            "attribute_intent": {"paper_abstract_vector": "{intent}", "keyword_text_vector": "{intent}"}
+        },
+        "T78": {
+            "question": "Retrieve papers that talk about *{intent}* by their abstracts and cite papers talking about *{intent}* by their abstracts too.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p1"]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p2"]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper)-[:CITES]->(p2:Paper) WHERE p1.paper_field='computer science' and p2.paper_field='computer science' and p1.paper_abstract <> '' and p2.paper_abstract <> '' RETURN p1.paper_id as paper_id1, p2.paper_id as paper_id2 "
+            },
+            "attribute_intent": {"paper_abstract_vector": "{intent}"}
+        },
+        "T79": {
+            "question": "Retrieve papers that talk about *{intent}* by their titles and published after 2011 on venues studying *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract", "paper_year"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != '' and paper_year > 2011",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' and p.paper_year > 2011 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_title_vector": "{intent}", "venue_text_vector": "{intent}"}
+        },
+        "T80": {
+            "question": "Retrieve papers that talk about *{intent}* by their abstracts and published after 2011 on venues studying *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract", "paper_year"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != '' and paper_year > 2011",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' and p.paper_year > 2011 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_abstract_vector": "{intent}", "venue_text_vector": "{intent}"}
+        },
+        "T81": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their titles and have keywords talking about *{intent_or}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN p.paper_id, k.keyword_id "
+            },
+            "attribute_intent": {"paper_title_vector": "{intent_or}", "keyword_text_vector": "{intent_or}"}
+        },
+        "T82": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their titles and cite papers talking about *{intent_or}* by their titles too.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p1"]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p2"]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper)-[:CITES]->(p2:Paper) WHERE p1.paper_field='computer science' and p2.paper_field='computer science' and p1.paper_abstract <> '' and p2.paper_abstract <> '' RETURN p1.paper_id as paper_id1, p2.paper_id as paper_id2 "
+            },
+            "attribute_intent": {"paper_title_vector": "{intent_or}"}
+        },
+        "T83": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their abstracts and have keywords talking about *{intent_or}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN p.paper_id, k.keyword_id "
+            },
+            "attribute_intent": {"paper_abstract_vector": "{intent_or}", "keyword_text_vector": "{intent_or}"}
+        },
+        "T84": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their abstracts and cite papers talking about *{intent_or}* by their abstracts too.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p1"]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p2"]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper)-[:CITES]->(p2:Paper) WHERE p1.paper_field='computer science' and p2.paper_field='computer science' and p1.paper_abstract <> '' and p2.paper_abstract <> '' RETURN p1.paper_id as paper_id1, p2.paper_id as paper_id2 "
+            },
+            "attribute_intent": {"paper_abstract_vector": "{intent_or}"}
+        },
+        "T85": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their titles and published after 2011 on venues studying *{intent_or}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_title_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract", "paper_year"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != '' and paper_year > 2011",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' and p.paper_year > 2011 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_title_vector": "{intent_or}", "venue_text_vector": "{intent_or}"}
+        },
+        "T86": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their abstracts and published after 2011 on venues studying *{intent_or}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_abstract_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract", "paper_year"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != '' and paper_year > 2011",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' and p.paper_year > 2011 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_abstract_vector": "{intent_or}", "venue_text_vector": "{intent_or}"}
+        },
+        "T87": {
+            "question": "Retrieve papers that talk about *{intent}* and have keywords talking about *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN p.paper_id, k.keyword_id "
+            },
+            "attribute_intent": {"paper_vector": "{intent}", "keyword_text_vector": "{intent}"}
+        },
+        "T88": {
+            "question": "Retrieve papers that talk about *{intent}* and cite papers talking about *{intent}* too.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p1"]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p2"]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper)-[:CITES]->(p2:Paper) WHERE p1.paper_field='computer science' and p2.paper_field='computer science' and p1.paper_abstract <> '' and p2.paper_abstract <> '' RETURN p1.paper_id as paper_id1, p2.paper_id as paper_id2 "
+            },
+            "attribute_intent": {"paper_vector": "{intent}"}
+        },
+        "T89": {
+            "question": "Retrieve papers that talk about *{intent}* and published after 2011 venues studying *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract", "paper_year"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != '' and paper_year > 2011",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' and p.paper_year > 2011 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_vector": "{intent}", "venue_text_vector": "{intent}"}
+        },
+        "T90": {
+            "question": "Retrieve papers that talk about *{intent_or}* and have keywords talking about *{intent_or}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:HAS_KEYWORD]->(k:Keyword) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN p.paper_id, k.keyword_id "
+            },
+            "attribute_intent": {"paper_vector": "{intent_or}", "keyword_text_vector": "{intent_or}"}
+        },
+        "T91": {
+            "question": "Retrieve papers that talk about *{intent_or}* and cite papers talking about *{intent_or}* too.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p1"]
+                    },
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p2"]
+                    }
+                ],
+                "Query": "MATCH (p1:Paper)-[:CITES]->(p2:Paper) WHERE p1.paper_field='computer science' and p2.paper_field='computer science' and p1.paper_abstract <> '' and p2.paper_abstract <> '' RETURN p1.paper_id as paper_id1, p2.paper_id as paper_id2 "
+            },
+            "attribute_intent": {"paper_vector": "{intent_or}"}
+        },
+        "T92": {
+            "question": "Retrieve papers that talk about *{intent_or}* and published after 2011 on venues studying *{intent_or}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": ["paper_field", "paper_abstract", "paper_year"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != '' and paper_year > 2011",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent_or}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' and p.paper_year > 2011 RETURN p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_vector": "{intent_or}", "venue_text_vector": "{intent_or}"}
+        },
+        "T93": {
+            "question": "Retrieve venues studying *{intent}* and using keywords about *{intent}*.",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    },
+                    {
+                        "entity": "Keyword",
+                        "vector fields": ["keyword_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["k"]
+                    }
+                ],
+                "Query": "MATCH (v:Venue)<-[:PUBLISHED_AT]-(p:Paper)-[:HAS_KEYWORD]->(k) RETURN DISTINCT v.venue_id, k.keyword_id "
+            },
+            "attribute_intent": {"venue_text_vector": "{intent}", "keyword_text_vector": "{intent}"}
+        },
+        "T94": {
+            "question": "Retrieve papers studying *{intent}* and published at venues talking about *{intent}*",
+            "question_components": {
+                "entities": [
+                    {
+                        "entity": "Paper",
+                        "vector fields": ["paper_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": ["paper_field", "paper_abstract"],
+                        "filtering text": "paper_field=='computer science' and paper_abstract != ''",
+                        "variable mapping": ["p"]
+                    },
+                    {
+                        "entity": "Venue",
+                        "vector fields": ["venue_text_vector"],
+                        "semantic text": "{intent}",
+                        "scalar fields": [],
+                        "filtering text": "",
+                        "variable mapping": ["v"]
+                    }
+                ],
+                "Query": "MATCH (p:Paper)-[:PUBLISHED_AT]->(v:Venue) WHERE p.paper_field='computer science' and p.paper_abstract <> '' RETURN DISTINCT p.paper_id, v.venue_id "
+            },
+            "attribute_intent": {"paper_vector": "{intent}", "venue_text_vector": "{intent}"}
+        }
+    }
+}

@@ -1,0 +1,292 @@
+{
+    "QC1": {
+        "T1": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* ?"
+        },
+        "T2": {
+            "question": "Which papers published after {paperYear} discuss *{intent_or}* ?"
+        },
+        "T3": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}* ?"
+        },
+        "T4": {
+            "question": "Which papers published between {paperYear1} and {paperYear2}  discuss *{intent_or}* ?"
+        },
+        "T5": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* on their titles ?"
+        },
+        "T6": {
+            "question": "Which papers published after {paperYear} discuss *{intent_or}* on their titles ?"
+        },
+        "T7": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}*  on their titles ?"
+        },
+        "T8": {
+            "question": "Which papers published between {paperYear1} and {paperYear2}  discuss *{intent_or}*  on their titles ?"
+        },
+        "T9": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* on their abstracts ?"
+        },
+        "T10": {
+            "question": "Which papers published after {paperYear} discuss *{intent_or}*  on their abstracts ?"
+        },
+        "T11": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}*  on their abstracts ?"
+        },
+        "T12": {
+            "question": "Which papers published between {paperYear1} and {paperYear2}  discuss *{intent_or}*  on their abstracts ?"
+        },
+        "T13": {
+            "question": "Which papers published after {paperYear} discuss *{intent}* on their titles or abstracts ?"
+        },
+        "T14": {
+            "question": "Which papers published between {paperYear1} and {paperYear2} discuss *{intent}* on their titles or abstracts ?"
+        },
+        "T15": {
+            "question": "Which venues focus on *{intent}* ?"
+        },
+        "T16": {
+            "question": "Which venues focus on *{intent_or}* ?"
+        }
+    },
+    "QC2": {
+        "T17": {
+            "question": "Which authors published the most papers as first author in *{paperYear}* ?"
+        },
+        "T18": {
+            "question": "Which papers published in *{paperYear}* have the most authors ?"
+        },
+        "T19": {
+            "question": "Which paper published in *{paperYear}* have the most authors ?"
+        },
+        "20": {
+             "question": "Which keywords were most frequently used in *{paperYear}* ?"
+        },
+        "T21": {
+            "question": "Which venues published the most papers in *{paperYear}* ?"
+        },
+        "T22": {
+            "question": "Which venues have no papers published in *{paperYear}* ?"
+        },
+        "T23": {
+            "question": "Which authors published the most cited papers in *{paperYear}* ?"
+        },
+        "T24": {
+            "question": "Which are the collaborators of *{authorName}* ?"
+        },
+        "T25": {
+            "question": "Which are the most recent collaborators of *{authorName}* ?"
+        },
+        "T26": {
+            "question": "Which authors have published the most papers with *{authorName}* ?"
+        },
+        "T27": {
+            "question": "What are the most cited papers published by *{authorName}* ?"
+        },
+        "T28": {
+            "question": "How many self-citations have been done by *{authorName}* ?"
+        },
+        "T29": {
+            "question": "Which authors have the less self-citations ?"
+        },
+        "T30": {
+            "question": "Which authors have the most self-citations ?"
+        },
+        "T31": {
+            "question": "Which authors have the most self-citations in *{paperYear}* ?"
+        },
+        "T32": {
+            "question": "In which years the author *{authorName}* got the maximum of citations ?"
+        },
+        "T33": {
+            "question": "In which year the author *{authorName}* got the maximum of citations ?"
+        },
+        "T34": {
+            "question": "Which papers are the most cited in {paperYear} ?"
+        },
+        "T35": {
+            "question": "Which venues have received the most citations in {paperYear} ?"
+        },
+        "T36": {
+            "question": "Which venues have received the most citations ?"
+        },
+        "T37": {
+            "question": "Which venues have received the most citations per year ?"
+        },
+        "T38": {
+            "question": "In which years author *{authorName}* has published the most papers as first-author ?"
+        },
+        "T39": {
+            "question": "Which authors have published the most papers as first-authors ?"
+        },
+        "T40": {
+            "question": "Count the papers authored by {authorName} grouped by authorship position."
+        },
+        "T41": {
+            "question": "Which keywords are most frequently used by {authorName} ?"
+        },
+        "T42": {
+            "question": "Which authors have published the highest number of papers in the same venue, regardless of publication year?"
+        },
+        "T43": {
+            "question": "Which authors have published the highest number of papers in the same venue per year?"
+        },
+        "T44": {
+            "question": "Which keywords are most frequently used by *{authorName}* after {paperYear} ?"
+        },
+        "T45": {
+            "question": "What are the most highly cited papers published between {paperYear1} and {paperYear2} ?"
+        },
+        "T46": {
+            "question": "Which papers received the most citations between {paperYear1} and {paperYear2} ?"
+        },
+        "T47": {
+            "question": "Which venues received the most citations between {paperYear1} and {paperYear2} ?"
+        },
+        "T48": {
+            "question": "Which venues published highly cited papers between {paperYear1} and {paperYear2} ?"
+        }
+    },
+    "QC3": {
+        "T49": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent}* ?"
+        },
+        "T50": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent_or}* ?"
+        },
+        "T51": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent}* ?"
+        },
+        "T52": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent_or}* ?"
+        },
+        "T53": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent}* ?"
+        },
+        "T54": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent_or}* ?"
+        },
+        "T55": {
+                "question": "Which papers published after {paperYear} discuss *{intent}* and have only one author ?"
+        },
+        "T56": {
+                "question": "Which papers published after {paperYear} discuss *{intent_or}* and have only one author ?"
+        },
+        "T57": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent}* on their titles ?"
+        },
+        "T58": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent_or}* on their titles ?"
+        },
+        "T59": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent}* on their titles ?"
+        },
+        "T60": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent_or}* on their titles ?"
+        },
+        "T61": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent}* on their titles ?"
+        },
+        "T62": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent_or}* on their titles ?"
+        },
+        "T63": {
+                "question": "Which papers published after {paperYear} discuss *{intent}* on their titles and have only one author ?"
+        },
+        "T64": {
+                "question": "Which papers published after {paperYear} discuss *{intent_or}* on their titles and have only one author ?"
+        },
+        "T65": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent}* on their abstracts ?"
+        },
+        "T66": {
+            "question": "Which authors published papers after {paperYear} that discuss *{intent_or}* on their abstracts ?"
+        },
+        "T67": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent}* on their abstracts ?"
+        },
+        "T68": {
+            "question": "Which keywords are associated to papers that were published after {paperYear} and discuss *{intent_or}* on their abstracts ?"
+        },
+        "T69": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent}* on their abstracts ?"
+        },
+        "T70": {
+                "question": "Which are first-authors of papers that were published after {paperYear} and discuss *{intent_or}* on their abstracts ?"
+        },
+        "T71": {
+                "question": "Which papers published after {paperYear} discuss *{intent}* on their abstracts and have only one author ?"
+        },
+        "T72": {
+                "question": "Which papers published after {paperYear} discuss *{intent_or}* on their abstracts and have only one author ?"
+        },
+        "T73": {
+                "question": "Which papers with only one author were published on venues focusing on *{intent}* ?"
+        },
+        "T74": {
+                "question": "Which papers with only one author were published on venues focusing on *{intent_or}* ?"
+        }
+    },
+    "QC4": {
+        "T75": {
+            "question": "Retrieve papers that talk about *{intent}* by their titles and have keywords talking about *{intent}*."
+        },
+        "T76": {
+            "question": "Retrieve papers that talk about *{intent}* by their titles and cite papers talking about *{intent}* by their titles too."
+        },
+        "T77": {
+            "question": "Retrieve papers that talk about *{intent}* by their abstracts and have keywords talking about *{intent}*."
+        },
+        "T78": {
+            "question": "Retrieve papers that talk about *{intent}* by their abstracts and cite papers talking about *{intent}* by their abstracts too."
+        },
+        "T79": {
+            "question": "Retrieve papers that talk about *{intent}* by their titles and published after 2011 on venues studying *{intent}*."
+        },
+        "T80": {
+            "question": "Retrieve papers that talk about *{intent}* by their abstracts and published after 2011 on venues studying *{intent}*."
+        },
+        "T81": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their titles and have keywords talking about *{intent_or}*."
+        },
+        "T82": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their titles and cite papers talking about *{intent_or}* by their titles too."
+        },
+        "T83": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their abstracts and have keywords talking about *{intent_or}*."
+        },
+        "T84": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their abstracts and cite papers talking about *{intent_or}* by their abstracts too."
+        },
+        "T85": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their titles and published after 2011 on venues studying *{intent_or}*."
+        },
+        "T86": {
+            "question": "Retrieve papers that talk about *{intent_or}* by their abstracts and published after 2011 on venues studying *{intent_or}*."
+        },
+        "T87": {
+            "question": "Retrieve papers that talk about *{intent}* and have keywords talking about *{intent}*."
+        },
+        "T88": {
+            "question": "Retrieve papers that talk about *{intent}* and cite papers talking about *{intent}* too."
+        },
+        "T89": {
+            "question": "Retrieve papers that talk about *{intent}* and published after 2011 venues studying *{intent}*."
+        },
+        "T90": {
+            "question": "Retrieve papers that talk about *{intent_or}* and have keywords talking about *{intent_or}*."
+        },
+        "T91": {
+            "question": "Retrieve papers that talk about *{intent_or}* and cite papers talking about *{intent_or}* too."
+        },
+        "T92": {
+            "question": "Retrieve papers that talk about *{intent_or}* and published after 2011 on venues studying *{intent_or}*."
+        },
+        "T93": {
+            "question": "Retrieve venues studying *{intent}* and using keywords about *{intent}*."
+        },
+        "T94": {
+            "question": "Retrieve papers studying *{intent}* and published at venues talking about *{intent}*"
+        }
+    }
+}
