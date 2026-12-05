@@ -2,6 +2,8 @@
 
 HyGraQA is a benchmark for evaluating question answering over knowledge graphs when questions combine **semantic similarity** with **structured graph constraints**. It covers both natural-language questions and structured query decompositions, including semantic search over paper, venue, and keyword attributes; scalar filters such as publication year; graph relations such as authorship, citations, venues, and keywords; and aggregate or negation-based questions.
 
+The benchmark is constructed from a knowledge graph derived from the Microsoft Academic Graph (MAG), publicly available at [Zenodo](https://zenodo.org/records/7611544). It uses MAG academic entities and relationships—such as papers, authors, venues, keywords, authorship, citations, and publication venues—to support hybrid semantic and structural question answering.
+
 The benchmark contains **94 question templates** organized into four classes and **2,182 instantiated questions**. Its templates vary in semantic target, attribute granularity, disjunctive intent, graph structure, and analytical operation.
 
 ## Benchmark contents
